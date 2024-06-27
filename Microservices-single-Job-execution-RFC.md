@@ -6,13 +6,13 @@ Microservices must not have any job management logic and persistence (especially
 
 ### Reasons:
 
-We do not bloat microservices with business logic and persistence logic.
-Sometimes it is hard to understand which job is running in a particular microservice. Job execution may contain multiple processes running multiple binaries (for example, REINVENT4 uses multiple autodock vina instances running, and it is hard to determine programmatically which process belongs to job1 or job2).
-Microservices that contain multiple jobs must have some level of synchronization between FastAPI workers (which leads to statement 1).
-Microservices that contain multiple jobs must have persistent storage (must be deployed outside of the container to satisfy 12-factor app practices).
-Due to common cloud development practices, there is a 1 app - 1 process - 1 container relation. All side services/processes must be deployed to another container or side-car.
-A parallel computing framework would be hard to design and implement. For example, [Parsl](https://github.com/Parsl/parsl), since there would be another level of container-job management and we cannot map job-id to container-id directly.
-Containers that run multiple jobs are harder to mock for testing purposes.
+1. We do not bloat microservices with business logic and persistence logic.
+2. Sometimes it is hard to understand which job is running in a particular microservice. Job execution may contain multiple processes running multiple binaries (for example, REINVENT4 uses multiple autodock vina instances running, and it is hard to determine programmatically which process belongs to job1 or job2).
+3. Microservices that contain multiple jobs must have some level of synchronization between FastAPI workers (which leads to statement 1).
+4. Microservices that contain multiple jobs must have persistent storage (must be deployed outside of the container to satisfy 12-factor app practices).
+5. Due to common cloud development practices, there is a 1 app - 1 process - 1 container relation. All side services/processes must be deployed to another container or side-car.
+6. A parallel computing framework would be hard to design and implement. For example, [Parsl](https://github.com/Parsl/parsl), since there would be another level of container-job management and we cannot map job-id to container-id directly.
+7. Containers that run multiple jobs are harder to mock for testing purposes.
 
 ### Suggested Container API:
 
