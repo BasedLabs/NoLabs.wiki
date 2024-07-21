@@ -27,8 +27,8 @@
 4. Once everything is working, add the microservice to the docker-compose.yaml file in the main directory.
 5. If changes are made to the microservice, update the version of the image in the docker-compose file for the respective microservice:
    ```yaml
-   esmfold:
-     image: 'ghcr.io/basedlabs/esmfold:1.0.0' # Update to higher version
+   diffdock:
+     image: 'ghcr.io/basedlabs/diffdock:1.0.0' # Update to higher version
    ```
 ## Changing Backend/Frontend in NoLabs
    Pull requests (PRs) should be either bug fixes, meaningful refactoring, or new features. 
