@@ -7,6 +7,10 @@
 
 ## Making Changes
 ### Adding New Models
+Check out this doc to see the list of models we are planning to add: https://docs.google.com/spreadsheets/d/1LWesyped-BLMxG0gmJUVksmx_PnnE-hpj8k9LPxiDvo/edit?usp=sharing 
+
+But feel free to add the ones you like!
+
 1. To add new models, create a folder within the microservices/ directory.
 2. The folder should contain:
    - A build directory with a Dockerfile inside it.
