@@ -135,7 +135,7 @@ class RunEsmFoldLightOperator(ExecuteJobOperator):
 ---
 
 ### **Module Structure**
-- A visual representation of the module structure can be found at the following link: [Excalidraw Module Structure](https://excalidraw.com/#json=yG0EBd59KYdHQCuJhK2DT,BGpVhqeWRJ5izkpmlkhtOA).
+- A visual representation of the module structure can be found at the following link: [Excalidraw Module Structure](https://excalidraw.com/#json=6PiGwXihnpIW2nrrqBovd,KCtWqQOiQtDgVEScL3wDAw).
 
 ---
 
